@@ -1,17 +1,28 @@
- 😃 **Hey! Nice to meet you.**
+👋 Hi, I'm Puspanjali Sarma
 
-# 💫About Me :
-👩🏻‍💻 I’m a 𝗗𝗮𝘁𝗮 𝗮𝗻𝗱 𝗔𝗜 𝗣𝗿𝗮𝗰𝘁𝗶𝘁𝗶𝗼𝗻𝗲𝗿, working as 𝗣𝗿𝗶𝗻𝗰𝗶𝗽𝗮𝗹 𝗗𝗮𝘁𝗮 𝗦𝗰𝗶𝗲𝗻𝘁𝗶𝘀𝘁 and 𝗻𝗼𝘃𝗶𝗰𝗲 𝗔𝗜 𝗥𝗲𝘀𝗲𝗮𝗿𝗰𝗵𝗲𝗿.
+🏗️ Engineering Leader building production-grade **Agentic AI systems**, 
+**LLMOps platforms**, and **enterprise data engineering** at scale.
 
-👀 I’m interested in 𝗔𝗿𝘁𝗶𝗳𝗶𝗰𝗶𝗮𝗹 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 , 𝗠𝗮𝗰𝗵𝗶𝗻𝗲 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴, 𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲, 𝗗𝗮𝘁𝗮 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 and 𝗖𝗹𝗼𝘂𝗱 𝗔𝗜
+Currently leading **ITOM Synthetic Monitoring & Agentic AI** at ServiceNow — 
+designing multi-agent orchestration, safe-autonomy governance, and 
+AI-assisted provisioning workflows for enterprise SRE teams.
 
-🌱 I’m currently working on 𝗡𝗮𝘁𝘂𝗿𝗮𝗹 𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲 𝗣𝗿𝗼𝗰𝗲𝘀𝘀𝗶𝗻𝗴, 𝗧𝗶𝗺𝗲 𝗦𝗲𝗿𝗶𝗲𝘀 and 𝗔𝘂𝘁𝗼 𝗠𝗟
+🚀 What I work on:
+- Production Agentic AI: RAG systems, LLM orchestration, HITL governance, 
+  agent trust boundaries & safe-autonomy frameworks
+- LLMOps & AgentOps: evaluation harnesses, guardrails, CI/CD for AI systems
+- Enterprise Data Platforms: Snowflake, Azure, Databricks, real-time pipelines
+- AI Governance: responsible AI, compliance frameworks, architecture boards
 
-💞️ I’m looking to collaborate on Research and Development , Real Time Use Case Development in AI/ML and Cloud AI
+📚 Published author of [**Strategic AI Leadership Through Data**](https://www.amazon.in/Strategic-Leadership-Through-Data-transformation/dp/9365895758)
+🏆 **AIM 40 Under 40 Data Scientists, India (2025)**
+✍️ Writing on AI in production: [Medium](https://medium.com/@puspanjalisarma23) 
+   | [LinkedIn Newsletter](https://www.linkedin.com/newsletters/scaling-ai-without-hype-7412051308393787392/)
 
-🥅 **2025 𝗚𝗼𝗮𝗹𝘀**: Explore the more and more research of Voice bases AI Agents, Agentic AI, AI Roadmap and Strategy ans AI Innovation in Business Transformation. 
+🤝 Open to collaborating on: Agentic AI patterns, LLMOps tooling, 
+   enterprise GenAI architecture
 
-📫 How to reach me puspanjalisarma23@gmail.com
+📫 puspanjalisarma23@gmail.com
 
 ## 🌐Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/puspanjalisarma/) 
