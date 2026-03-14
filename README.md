@@ -15,7 +15,8 @@ AI-assisted provisioning workflows for enterprise SRE teams.
 - AI Governance: responsible AI, compliance frameworks, architecture boards
 
 📚 Published author of [**Strategic AI Leadership Through Data**](https://www.amazon.in/Strategic-Leadership-Through-Data-transformation/dp/9365895758)
-🏆 **AIM 40 Under 40 Data Scientists, India (2025)**
+🏆 **AIM 40 Under 40 Data Scientists, India (2025)** 
+🏆 **LinkedIn AI Top Voice, India (2023)**
 ✍️ Writing on AI in production: [Medium](https://medium.com/@puspanjalisarma23) 
    | [LinkedIn Newsletter](https://www.linkedin.com/newsletters/scaling-ai-without-hype-7412051308393787392/)
 
