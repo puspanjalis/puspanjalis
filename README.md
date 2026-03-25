@@ -1,47 +1,93 @@
 👋 Hi, I'm Puspanjali Sarma
 
-🏗️ Engineering Leader building production-grade **Agentic AI systems**, 
-**LLMOps platforms**, and **enterprise data engineering** at scale.
-
-Currently leading **ITOM Synthetic Monitoring & Agentic AI** at ServiceNow — 
-designing multi-agent orchestration, safe-autonomy governance, and 
-AI-assisted provisioning workflows for enterprise SRE teams.
-
-🚀 What I work on:
-- Production Agentic AI: RAG systems, LLM orchestration, HITL governance, 
-  agent trust boundaries & safe-autonomy frameworks
-- LLMOps & AgentOps: evaluation harnesses, guardrails, CI/CD for AI systems
-- Enterprise Data Platforms: Snowflake, Azure, Databricks, real-time pipelines
-- AI Governance: responsible AI, compliance frameworks, architecture boards
-
-📚 Published author of [**Strategic AI Leadership Through Data**](https://www.amazon.in/Strategic-Leadership-Through-Data-transformation/dp/9365895758)
-🏆 **AIM 40 Under 40 Data Scientists, India (2025)** 
-🏆 **LinkedIn AI Top Voice, India (2023)**
-✍️ Writing on AI in production: [Medium](https://medium.com/@puspanjalisarma23) 
-   | [LinkedIn Newsletter](https://www.linkedin.com/newsletters/scaling-ai-without-hype-7412051308393787392/)
-
-🤝 Open to collaborating on: Agentic AI patterns, LLMOps tooling, 
-   enterprise GenAI architecture
-
-📫 puspanjalisarma23@gmail.com
-
-## 🌐Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/puspanjalisarma/) 
-
-# 💻Tech Stack
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)
-# 📊GitHub Stats :
-![](https://github-readme-stats.vercel.app/api?username=puspanjalis&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=puspanjalis&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=puspanjalis&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=puspanjalis&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Engineering Leader — Data, ML & AI Platforms  
+Agentic AI • LLMOps • Enterprise AI Systems
 
 ---
-[![](https://visitcount.itsvg.in/api?id=puspanjalis&icon=0&color=0)](https://visitcount.itsvg.in)
 
-**Thanks for visiting me!** 😃
+## What I Build
+
+I design and scale **enterprise AI systems that move beyond experimentation into production**.
+
+My focus is not just models — but the systems around them:
+- Agentic AI with real-world autonomy (and guardrails)  
+- LLMOps and MLOps for production reliability  
+- Data platforms that drive measurable business outcomes  
+- AI governance frameworks that enable safe scale  
+
+---
+
+## Current Focus
+
+**→ Making Agentic AI production-ready**
+
+Building systems that:
+- Detect gaps, reason over enterprise data, and take action  
+- Operate with **trust boundaries, auditability, and human-in-the-loop controls**  
+- Scale across complex enterprise environments  
+
+---
+
+## Selected Impact
+
+- Built **5 production RAG + agentic AI systems** used by 1,000+ users  
+- Reduced ML/AI deployment overhead by **40%** through MLOps & LLMOps  
+- Delivered **$10M+ annual savings** via AI-driven platform modernization  
+- Led **50+ engineering teams** across AI, data, and platform functions  
+- Improved forecasting accuracy by **28%** and reduced stockouts by **35%**  
+
+---
+
+## Thought Leadership & Recognition
+
+📚 Author of [**Strategic AI Leadership Through Data**](https://www.amazon.in/Strategic-Leadership-Through-Data-transformation/dp/9365895758) — a practical playbook for scaling AI in enterprises  
+
+🏆 AIM 40 Under 40 Data Scientists, India (2025)  
+🏆 LinkedIn AI Top Voice, India (2023)  
+
+✍️ Writing about real-world AI systems (not just demos):  
+- [Medium](https://medium.com/@puspanjalisarma23)  
+- [Scaling AI Without Hype (Newsletter)](https://www.linkedin.com/newsletters/scaling-ai-without-hype-7412051308393787392/)  
+
+---
+
+## How I Think
+
+- **Systems > Models** — production success depends on architecture, not just accuracy  
+- **Governance enables scale** — not a blocker, but a multiplier  
+- **AI must be accountable** — observability, evaluation, and control are non-negotiable  
+- **Great teams build great systems** — I invest deeply in people and culture  
+
+---
+
+## Flagship Work (In Progress)
+
+→ **Enterprise Agentic AI Platform**  
+Production-grade multi-agent system with orchestration, RAG, evaluation, and governance  
+
+→ **AI Governance & Guardrails Framework**  
+Design patterns for safe autonomy, auditability, and trust boundaries  
+
+→ **LLMOps at Scale**  
+Deployment, monitoring, and cost-aware AI systems for enterprise environments  
+
+---
+
+## What You’ll Find Here
+
+- Enterprise Agentic AI patterns  
+- LLMOps and MLOps architectures  
+- AI governance and guardrail frameworks  
+- Data platform design patterns  
+- Practical systems — not just experiments  
+
+---
+
+## Connect
+
+LinkedIn: https://linkedin.com/in/puspanjalisarma  
+Email: puspanjalisarma23@gmail.com  
+
+---
+
+*Building AI systems that work — at scale, in production, with impact.*
