@@ -1,7 +1,7 @@
 👋 Hi, I'm Puspanjali Sarma
 
 ## Engineering Leader — Data, ML & AI Platforms  
-Agentic AI • LLMOps • Enterprise AI Systems
+Agentic AI • LLMOps • Enterprise AI Systems • Foundational Machine Learning & AI • Data Science
 
 ---
 
