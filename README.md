@@ -86,7 +86,7 @@ Deployment, monitoring, and cost-aware AI systems for enterprise environments
 ## Connect
 
 LinkedIn: https://linkedin.com/in/puspanjalisarma  
-Email: puspanjalisarma23@gmail.com  
+Email: puspanjali.sarma@criterionaiproductlab.com 
 
 ---
 
